@@ -1,0 +1,43 @@
+{
+  "api_endpoint": {
+    "type": "string",
+    "description": "5000choyen API 地址",
+    "hint": "例如: http://127.0.0.1:3000/api/5000choyen",
+    "default": "http://127.0.0.1:3000/api/5000choyen"
+  },
+  "request_timeout_sec": {
+    "type": "int",
+    "description": "API 请求超时(秒)",
+    "slider": {
+      "min": 3,
+      "max": 60,
+      "step": 1
+    },
+    "default": 12
+  },
+  "default_top": {
+    "type": "string",
+    "description": "默认顶部文字",
+    "default": "5000兆"
+  },
+  "default_bottom": {
+    "type": "string",
+    "description": "默认底部文字",
+    "default": "我都要"
+  },
+  "is_compress_image": {
+    "type": "bool",
+    "description": "是否压缩输出图片",
+    "default": true
+  },
+  "max_output_px": {
+    "type": "int",
+    "description": "输出图像最大边长",
+    "slider": {
+      "min": 512,
+      "max": 2048,
+      "step": 64
+    },
+    "default": 1200
+  }
+}
