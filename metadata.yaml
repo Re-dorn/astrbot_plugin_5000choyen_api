@@ -2,5 +2,5 @@ name: astrbot_plugin_5000choyen_api
 display_name: 5000兆生成器(API)
 desc: 单功能 5000choyen 生成插件，通过 HTTP API 生成图片并发送
 version: v0.1.0
-author: redorn
-repo: https://github.com/redorn/astrbot_plugin_5000choyen_api
+author: Re-dorn
+repo: https://github.com/Re-dorn/astrbot_plugin_5000choyen_api
